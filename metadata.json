@@ -1,0 +1,5 @@
+{
+  "name": "Mediumifier",
+  "description": "Transforms raw text into a Medium-style formatted article with AI-generated illustrations and data visualizations.",
+  "requestFramePermissions": []
+}
