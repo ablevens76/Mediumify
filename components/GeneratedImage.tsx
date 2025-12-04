@@ -99,9 +99,11 @@ export const GeneratedImage: React.FC<GeneratedImageProps> = ({ id, prompt }) =>
 
         {/* Content */}
         <div className="p-6 bg-white relative">
-            <div className="font-mono text-sm text-gray-700 leading-relaxed break-words select-all">
+            <div className="font-mono text-sm text-gray-700 leading-relaxed break-words">
                 <span className="text-gray-400 font-bold select-none">[[[ </span>
-                {prompt}
+                <span className="bg-yellow-50 rounded px-1">
+                    {prompt}
+                </span>
                 <span className="text-gray-400 font-bold select-none"> ]]]</span>
             </div>
             
