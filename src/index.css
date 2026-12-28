@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-editorial: Charter, "Bitstream Charter", "Sitka Text", Georgia, Cambria, "Times New Roman", serif;
+    --font-sans-ui: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono-code: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    --paper: #f6f2ea;
+    --surface: #ffffff;
+    --ink: #171614;
+    --ink-muted: #5b554c;
+    --accent: #c84b31;
+    --rule: #dfd8cb;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans-ui);
+    background-color: var(--paper);
+    color: var(--ink);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono-code);
+}
+
+/* Custom hairline scrollbars */
+.editorial-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.editorial-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.editorial-scroll::-webkit-scrollbar-thumb {
+  background: #cfc6b6;
+  border-radius: 999px;
+}
+
+.editorial-scroll::-webkit-scrollbar-thumb:hover {
+  background: #b0a592;
+}
+
+/* Clean print-to-PDF support (replaces blurry html2canvas + jspdf hack) */
+@media print {
+  @page {
+    margin: 0.75in;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-article {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

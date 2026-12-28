@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Mediumify — Offline Editorial Studio banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171614"/>
+      <stop offset="60%" stop-color="#1F1D19"/>
+      <stop offset="100%" stop-color="#2A241E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C84B31"/>
+      <stop offset="100%" stop-color="#E6A94B"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#F6F2EA" stroke-width="0.6" opacity="0.06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="380" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="20" fill="url(#grid)"/>
+
+  <!-- Editorial rule frame -->
+  <rect x="24" y="24" width="1152" height="332" rx="12" fill="none" stroke="#F6F2EA" stroke-opacity="0.14" stroke-width="1"/>
+
+  <!-- Decorative right-side mock article & OG card preview -->
+  <g transform="translate(765 56)">
+    <rect x="18" y="18" width="352" height="224" rx="10" fill="#C84B31" opacity="0.22"/>
+    <rect x="0" y="0" width="352" height="224" rx="10" fill="#F6F2EA"/>
+    <rect x="0" y="0" width="352" height="8" rx="4" fill="url(#accent)"/>
+    <!-- Header pill -->
+    <rect x="24" y="26" width="96" height="20" rx="10" fill="#171614"/>
+    <text x="72" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#F6F2EA" text-anchor="middle" letter-spacing="1.2">PREFLIGHT 94</text>
+    <!-- Mock serif headline lines -->
+    <text x="24" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="700" fill="#171614">Ship sharper essays.</text>
+    <text x="24" y="110" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#5A554E">Offline Markdown AST · RAKE Topics · OG SVG</text>
+    <!-- Mock editorial rules -->
+    <line x1="24" y1="128" x2="328" y2="128" stroke="#171614" stroke-opacity="0.12" stroke-width="1"/>
+    <rect x="24" y="142" width="290" height="7" rx="3.5" fill="#171614" opacity="0.18"/>
+    <rect x="24" y="156" width="260" height="7" rx="3.5" fill="#171614" opacity="0.14"/>
+    <rect x="24" y="170" width="210" height="7" rx="3.5" fill="#171614" opacity="0.12"/>
+    <!-- Tag chips -->
+    <rect x="24" y="188" width="68" height="20" rx="10" fill="#EDE5D8"/>
+    <text x="58" y="202" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#171614" text-anchor="middle">Markdown</text>
+    <rect x="100" y="188" width="52" height="20" rx="10" fill="#EDE5D8"/>
+    <text x="126" y="202" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#171614" text-anchor="middle">RAKE</text>
+    <rect x="160" y="188" width="76" height="20" rx="10" fill="#C84B31" opacity="0.16"/>
+    <text x="198" y="202" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="600" fill="#9E351F" text-anchor="middle">1200×630 SVG</text>
+    <!-- Live bar chart mini widget -->
+    <rect x="258" y="146" width="70" height="62" rx="6" fill="#171614"/>
+    <rect x="270" y="178" width="8" height="20" rx="2" fill="#E6A94B"/>
+    <rect x="283" y="166" width="8" height="32" rx="2" fill="#C84B31"/>
+    <rect x="296" y="158" width="8" height="40" rx="2" fill="#34D399"/>
+    <rect x="309" y="172" width="8" height="26" rx="2" fill="#F6F2EA" opacity="0.7"/>
+  </g>
+
+  <!-- Left brand & copy -->
+  <g transform="translate(64 70)">
+    <g>
+      <rect x="0" y="0" width="44" height="44" rx="10" fill="#C84B31"/>
+      <text x="22" y="31" font-family="Georgia, serif" font-size="26" font-weight="700" font-style="italic" fill="#F6F2EA" text-anchor="middle">M</text>
+      <text x="60" y="19" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#E6A94B" letter-spacing="2">ABLEVENS76 · v2.0 · 100% LOCAL</text>
+      <text x="60" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#B9B1A6">Zero API Keys · Zero Tracking · Zero Raw HTML Injection</text>
+    </g>
+
+    <text x="0" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="64" font-weight="700" fill="#F6F2EA" letter-spacing="-1.5">Mediumify</text>
+    <rect x="0" y="140" width="148" height="4" rx="2" fill="url(#accent)"/>
+
+    <text x="0" y="178" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#DCD4C9">
+      Offline Editorial Studio, SEO Preflight Inspector,
+    </text>
+    <text x="0" y="206" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#DCD4C9">
+      SVG Cover Card Generator &amp; Multi-Platform Packager.
+    </text>
+
+    <!-- Bottom pill strip -->
+    <g transform="translate(0 232)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#F6F2EA">
+      <rect x="0" y="0" width="122" height="28" rx="6" fill="#2A2722" stroke="#F6F2EA" stroke-opacity="0.16"/>
+      <text x="61" y="18" text-anchor="middle">Safe MD AST</text>
+      <rect x="134" y="0" width="136" height="28" rx="6" fill="#2A2722" stroke="#F6F2EA" stroke-opacity="0.16"/>
+      <text x="202" y="18" text-anchor="middle">RAKE + TF-IDF</text>
+      <rect x="282" y="0" width="132" height="28" rx="6" fill="#2A2722" stroke="#F6F2EA" stroke-opacity="0.16"/>
+      <text x="348" y="18" text-anchor="middle">Flesch + 238 WPM</text>
+      <rect x="426" y="0" width="154" height="28" rx="6" fill="#2A2722" stroke="#F6F2EA" stroke-opacity="0.16"/>
+      <text x="503" y="18" text-anchor="middle">Dev.to · Medium · Hugo</text>
+    </g>
+  </g>
+</svg>

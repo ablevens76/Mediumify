@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Mediumify icon">
+  <rect width="64" height="64" rx="14" fill="#171614"/>
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#C84B31" stroke-width="1.5" opacity="0.75"/>
+  <path d="M15 47V20h5.4l11.6 17.6L43.6 20H49v27h-5.6V29.4L32.8 45.2h-1.6L20.6 29.4V47H15z" fill="#F6F2EA"/>
+  <circle cx="49" cy="14" r="4" fill="#C84B31"/>
+</svg>
